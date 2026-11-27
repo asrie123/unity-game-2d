@@ -1,0 +1,351 @@
+fileFormatVersion: 2
+guid: 0fc6a1c62630d2448bbba5ab6949b07a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 592962579486933247
+    second: leocauthang1024x512_0
+  - first:
+      213: 8193978469025089344
+    second: leocauthang1024x512_1
+  - first:
+      213: 3587036360323937782
+    second: leocauthang1024x512_2
+  - first:
+      213: 8845968104742611380
+    second: leocauthang1024x512_3
+  - first:
+      213: -1382217234695039310
+    second: leocauthang1024x512_4
+  - first:
+      213: -6987258728686207364
+    second: leocauthang1024x512_5
+  - first:
+      213: -5695387679938943824
+    second: leocauthang1024x512_6
+  - first:
+      213: 4093588163774461687
+    second: leocauthang1024x512_7
+  - first:
+      213: 4833877675086239231
+    second: leocauthang1024x512_8
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: leocauthang1024x512_0
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 107
+        width: 30
+        height: 298
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff00b6b0350aa3800800000000000000
+      internalID: 592962579486933247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leocauthang1024x512_1
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 255
+        width: 22
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0478077010cd6b170800000000000000
+      internalID: 8193978469025089344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leocauthang1024x512_2
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 15
+        width: 46
+        height: 470
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f5b4859096b7c130800000000000000
+      internalID: 3587036360323937782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leocauthang1024x512_3
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 92
+        width: 76
+        height: 148
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b96e919f1133ca70800000000000000
+      internalID: 8845968104742611380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leocauthang1024x512_4
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 219
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b654939fb061dce0800000000000000
+      internalID: -1382217234695039310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leocauthang1024x512_5
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 96
+        width: 76
+        height: 144
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e39e2d435480f90800000000000000
+      internalID: -6987258728686207364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leocauthang1024x512_6
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 100
+        width: 76
+        height: 148
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b46a1f941be5f0b0800000000000000
+      internalID: -5695387679938943824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leocauthang1024x512_7
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 223
+        width: 6
+        height: 6
+      alignment: 9
+      pivot: {x: 0.5983378, y: 0.49999747}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f635860fb85fc830800000000000000
+      internalID: 4093588163774461687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leocauthang1024x512_8
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 104
+        width: 76
+        height: 140
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff5d43f6222651340800000000000000
+      internalID: 4833877675086239231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 654ae4119450812458a7db75c681f977
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      leocauthang1024x512_0: 592962579486933247
+      leocauthang1024x512_1: 8193978469025089344
+      leocauthang1024x512_2: 3587036360323937782
+      leocauthang1024x512_3: 8845968104742611380
+      leocauthang1024x512_4: -1382217234695039310
+      leocauthang1024x512_5: -6987258728686207364
+      leocauthang1024x512_6: -5695387679938943824
+      leocauthang1024x512_7: 4093588163774461687
+      leocauthang1024x512_8: 4833877675086239231
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
